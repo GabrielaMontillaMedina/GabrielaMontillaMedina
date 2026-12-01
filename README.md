@@ -50,7 +50,9 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 #### 🤖 AI, Agents & Productivity
-![Claude](https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=github&logoColor=white)
 - **Agent skills and multi-agent orchestration**
@@ -76,7 +78,7 @@
 - [**ruflo**](https://github.com/GabrielaMontillaMedina/ruflo) — Agent orchestration platform with adaptive memory, autonomous workflows, RAG integration and conversational AI systems.
 - [**Agent-Reach**](https://github.com/GabrielaMontillaMedina/Agent-Reach) — CLI tool that helps AI agents search and access information across YouTube, Reddit, Twitter, GitHub and other platforms.
 - [**YouTube Agent Skill**](https://github.com/GabrielaMontillaMedina/youtube-agent-skill) — Eleven agent skills for generating scripts, hooks, titles, thumbnails, editing decisions and retention analysis.
-- [**Anthropic Cybersecurity Skills**](https://github.com/GabrielaMontillaMedina/Anthropic-Cybersecurity-Skills) — 817 structured cybersecurity skills mapped to MITRE ATT&CK, NIST CSF, MITRE ATLAS and other security frameworks.
+- [**Anthropic Cybersecurity Skills**](https://github.com/GabrielaMontillaMedina/Anthropic-Cybersecurity-Skills) — 817 structured cybersecurity skills mapped to MITRE ATT&CK, NIST CSF, MITRE ATLAS and security frameworks.
 
 #### 🎬 Video & Content Automation
 - [**Sloth Video Short Local**](https://github.com/GabrielaMontillaMedina/Sloth-video-short-local) — Local workflow for creating vertical short videos using Claude agents.
