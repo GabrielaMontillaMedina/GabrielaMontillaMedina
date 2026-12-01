@@ -3,7 +3,7 @@
 </div>
 
 <h1 align="center">Hi 👋, I'm Gabriela Montilla</h1>
-<h3 align="center">Full-Stack Developer | Salesforce Marketing Cloud Developer | AI Agent Builder</h3>
+<h3 align="center">Full-Stack Developer | AI Product Engineer | Salesforce Marketing Cloud Developer </h3>
 
 ---
 
