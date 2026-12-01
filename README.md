@@ -3,7 +3,7 @@
 </div>
 
 <h1 align="center">Hi 👋, I'm Gabriela Montilla</h1>
-<h3 align="center">Full-Stack Developer | Salesforce Marketing Cloud Developer | Exploring AI Agents</h3>
+<h3 align="center">Full-Stack Developer | Salesforce Marketing Cloud Developer | AI Agent Builder</h3>
 
 ---
 
@@ -13,8 +13,9 @@
 - ☁️ Salesforce Marketing Cloud Developer focused on **automation & personalization**
 - 📊 Strong expertise in **SQL, data modeling & performance optimization**
 - 🔐 Experience implementing **secure authentication and data handling (JWT, Spring Security, APIs)**
-- 🤖 Exploring **AI agents, agent skills, multi-agent orchestration and intelligent workflows**
-- 🎬 Learning to automate **video and social media content creation** with AI tools
+- 🤖 Building AI agents, agent skills and intelligent workflow automation
+- 🎬 Developing AI-assisted solutions for scripts, video creation and content optimization
+- 🛡️ Exploring cybersecurity applications for AI, mapped to frameworks such as MITRE ATT&CK and NIST
 - 🚀 Building scalable solutions and expanding my skills through hands-on projects
 
 ---
@@ -48,12 +49,15 @@
 #### 🚀 Deployment & DevOps
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-#### 🤖 AI & Productivity
-![Claude](https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=anthropic&logoColor=white)
+#### 🤖 AI, Agents & Productivity
+![Claude](https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=github&logoColor=white)
-- Exploring AI agent skills, multi-agent orchestration and workflow automation
-- Experimenting with AI-assisted video creation, content workflows and web research
+- **Agent skills and multi-agent orchestration**
+- **RAG, adaptive memory and vector database exploration**
+- AI-assisted scripts, video editing and content optimization
+- Web research automation and API integrations
+- Cybersecurity skills aligned with MITRE ATT&CK, NIST CSF and MITRE ATLAS
 
 #### 🧪 Tools & Environment
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -68,11 +72,19 @@
 
 ### 📌 Featured Work
 
-- 🏗️ [**Surotec Web**](https://github.com/GabrielaMontillaMedina/Website_Surotec_Fullstack) — Full-stack academic management platform with secure role-based access (Spring Boot + React)
-- 💳 [**Mi Banquito**](https://github.com/GabrielaMontillaMedina/Web-Banking-App-Simulation) — Banking simulation with JWT authentication and transaction workflows
-- 🤖 [**YouTube Agent Skills**](https://github.com/GabrielaMontillaMedina/youtube-agent-skill) — AI-assisted workflows for video scripts, editing plans and content optimization
-- 🎬 [**Sloth Video Short Local**](https://github.com/GabrielaMontillaMedina/Sloth-video-short-local) — Experimenting with local, agent-assisted vertical video creation
-- 🌐 [**Agent-Reach**](https://github.com/GabrielaMontillaMedina/Agent-Reach) — Exploring tools that help AI agents find and access information across online platforms
+#### 🤖 AI Agents & Automation
+- [**ruflo**](https://github.com/GabrielaMontillaMedina/ruflo) — Agent orchestration platform with adaptive memory, autonomous workflows, RAG integration and conversational AI systems.
+- [**Agent-Reach**](https://github.com/GabrielaMontillaMedina/Agent-Reach) — CLI tool that helps AI agents search and access information across YouTube, Reddit, Twitter, GitHub and other platforms.
+- [**YouTube Agent Skill**](https://github.com/GabrielaMontillaMedina/youtube-agent-skill) — Eleven agent skills for generating scripts, hooks, titles, thumbnails, editing decisions and retention analysis.
+- [**Anthropic Cybersecurity Skills**](https://github.com/GabrielaMontillaMedina/Anthropic-Cybersecurity-Skills) — 817 structured cybersecurity skills mapped to MITRE ATT&CK, NIST CSF, MITRE ATLAS and other security frameworks.
+
+#### 🎬 Video & Content Automation
+- [**Sloth Video Short Local**](https://github.com/GabrielaMontillaMedina/Sloth-video-short-local) — Local workflow for creating vertical short videos using Claude agents.
+- [**Awesome Opus 5.5 Videos**](https://github.com/GabrielaMontillaMedina/awesome-opus5-5-videos) — Collection of AI-generated videos and prompts created with Claude Opus 5.5.
+
+#### 🏗️ Full-Stack & Salesforce
+- [**Surotec Web**](https://github.com/GabrielaMontillaMedina/Website_Surotec_Fullstack) — Full-stack academic management platform with secure role-based access (Spring Boot + React).
+- [**Mi Banquito**](https://github.com/GabrielaMontillaMedina/Web-Banking-App-Simulation) — Banking simulation with JWT authentication and transaction workflows.
 
 ---
 
